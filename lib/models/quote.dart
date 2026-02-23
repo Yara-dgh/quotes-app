@@ -1,0 +1,61 @@
+class Quote {
+  final String text;
+  final String author;
+  Quote({required this.text, required this.author});
+}
+List<Quote> quotes = [
+Quote(text: "لا تنتظر الفرصة، اصنعها.", author: "غير معروف"),
+Quote(text: "الإصرار يهزم كل شيء.", author: "مثل عربي"),
+Quote(text: "الصبر مفتاح الفرج.", author: "مثل عربي"),
+Quote(text: "من جدّ وجد.", author: "مثل عربي"),
+Quote(text: "العقل السليم في الجسم السليم.", author: "مثل عربي"),
+Quote(text: "كن أنت التغيير الذي تريد أن تراه.", author: "غاندي"),
+Quote(text: "النجاح رحلة وليس محطة.", author: "مقولة تحفيزية"),
+Quote(text: "لا شيء مستحيل لمن يحاول.", author: "ألكسندر الأكبر"),
+Quote(text: "الأحلام لا تعمل إلا إذا عملت أنت.", author: "جون سي ماكسويل"),
+Quote(text: "الثقة بالنفس أول أسرار النجاح.", author: "رالف والدو إمرسون"),
+
+Quote(text: "Believe you can and you're halfway there.", author: "Theodore Roosevelt"),
+Quote(text: "Dream big and dare to fail.", author: "Norman Vaughan"),
+Quote(text: "Do something today that your future self will thank you for.", author: "Sean Patrick Flanery"),
+Quote(text: "Success is not final, failure is not fatal.", author: "Winston Churchill"),
+Quote(text: "Push yourself, because no one else will do it for you.", author: "Unknown"),
+Quote(text: "Stay hungry. Stay foolish.", author: "Steve Jobs"),
+Quote(text: "Doubt kills more dreams than failure ever will.", author: "Suzy Kassem"),
+Quote(text: "Everything you can imagine is real.", author: "Pablo Picasso"),
+Quote(text: "Turn your wounds into wisdom.", author: "Oprah Winfrey"),
+Quote(text: "Great things never come from comfort zones.", author: "Unknown"),
+
+Quote(text: "لا تقارن نفسك بأحد، أنت نسخة فريدة.", author: "مقولة تحفيزية"),
+Quote(text: "ابدأ الآن، فالبداية هي نصف الطريق.", author: "مثل عربي"),
+Quote(text: "النجاح يبدأ بخطوة.", author: "حكمة"),
+Quote(text: "اجعل اليوم أفضل من الأمس.", author: "تحفيزي"),
+Quote(text: "الفشل هو بداية النجاح.", author: "توماس إديسون"),
+Quote(text: "Believe in yourself.", author: "Unknown"),
+Quote(text: "Small steps every day.", author: "Unknown"),
+Quote(text: "Stay positive, work hard, make it happen.", author: "Unknown"),
+Quote(text: "Your only limit is your mind.", author: "Unknown"),
+Quote(text: "Work hard in silence, let success make the noise.", author: "Frank Ocean"),
+
+Quote(text: "كن صبورًا، فالأشياء الجميلة تحتاج وقتًا.", author: "حكمة"),
+Quote(text: "لا تستسلم، فالمعجزات تحدث يوميًا.", author: "مقولة تحفيزية"),
+Quote(text: "تعلم من الأمس، عش اليوم، واطمح للغد.", author: "ألبرت أينشتاين"),
+Quote(text: "Believe in the power of yet.", author: "Carol Dweck"),
+Quote(text: "Act as if what you do makes a difference. It does.", author: "William James"),
+Quote(text: "Hard work beats talent when talent doesn't work hard.", author: "Tim Notke"),
+Quote(text: "Keep going. Everything you need will come to you.", author: "Unknown"),
+Quote(text: "It always seems impossible until it's done.", author: "Nelson Mandela"),
+Quote(text: "Don't watch the clock; do what it does. Keep going.", author: "Sam Levenson"),
+Quote(text: "You are stronger than you think.", author: "Unknown"),
+
+Quote(text: "الحياة قصيرة، عشها بشغف.", author: "مقولة"),
+Quote(text: "لا تخف من البداية الجديدة.", author: "حكمة"),
+Quote(text: "الأمل يصنع المعجزات.", author: "حكمة"),
+Quote(text: "النجاح يحتاج شجاعة.", author: "تحفيزي"),
+Quote(text: "كل يوم فرصة جديدة.", author: "مقولة"),
+Quote(text: "Make today amazing.", author: "Unknown"),
+Quote(text: "Start where you are. Use what you have. Do what you can.", author: "Arthur Ashe"),
+Quote(text: "Difficult roads often lead to beautiful destinations.", author: "Unknown"),
+Quote(text: "Be so good they can't ignore you.", author: "Steve Martin"),
+Quote(text: "Never give up on a dream just because of the time it will take.", author: "Earl Nightingale"),
+];
